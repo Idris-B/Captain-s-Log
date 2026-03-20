@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep -l \"please set at least one package\")",
+      "Bash(xargs grep -l \"defaultLanguage\")",
+      "Bash(xargs grep -l \"8257024\")",
+      "Bash(python3 -c \" import json, sys data = json.load\\(sys.stdin\\) devices = data.get\\(''devices'', []\\) for d in devices: name = d.get\\(''productName'', ''''\\) src = d.get\\(''deviceSource'', ''''\\) api = d.get\\(''value'', {}\\).get\\(''os'', {}\\).get\\(''apiLevel'', ''''\\) if ''balance'' in name.lower\\(\\) or ''balance'' in str\\(src\\).lower\\(\\): print\\(f''{src}: {name} apiLevel={api}''\\) \")",
+      "Bash(python3 -c \":*)",
+      "Bash(node -e \" const zpm = require\\(''C:/Users/ibatt/AppData/Local/nvm/v22.18.0/node_modules/@zeppos/zeus-cli/node_modules/@zeppos/zpm/lib/node.js''\\); console.log\\(Object.keys\\(zpm\\).join\\(''\\\\n''\\)\\); \")",
+      "Bash(node -e \":*)",
+      "Bash(grep -o -P '.{0,300}assets.*\\\\+.*\\\\\\\\.r.{0,300}' '/c/Users/ibatt/AppData/Local/nvm/v22.18.0/node_modules/@zeppos/zeus-cli/node_modules/@zeppos/zpm/lib/node.js')",
+      "Bash(grep -o -P 'e\\\\+\"\"\\\\\\\\.r\"\"|t\\\\+\"\"\\\\\\\\.r\"\"|target.*\\\\\\\\.r|\\\\\\\\.r' '/c/Users/ibatt/AppData/Local/nvm/v22.18.0/node_modules/@zeppos/zeus-cli/node_modules/@zeppos/zpm/lib/node.js')",
+      "WebFetch(domain:docs.zepp.com)"
+    ]
+  }
+}
